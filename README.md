@@ -5,8 +5,7 @@
 
 <br />
 
-<!-- 타이핑 애니메이션 (민트 & Fira Code) -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=2DD4BF&center=true&vCenter=true&width=580&lines=Linux+System+%26+Nginx+Administration;Network+%26+Firewall+(Cisco+ASA%2C+OSPF);Building+TAC+(SSH%2FSFTP%2FSerial)+in+Rust;IT+Support+Center+(itoc)+%26+UNSEEN+Portfolio)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=2DD4BF&center=true&vCenter=true&width=600&lines=Infrastructure+%7C+Cloud+%7C+Information+Security;Linux+%26+Windows+Server+Administration;Network+%26+Firewall+(Cisco+ASA%2C+OSPF%2C+NAT);Building+TAC+Workbench+(Rust+%2F+Tauri);IT+Support+Center+(itoc)+%26+UNSEEN+Portfolio)](https://git.io/typing-svg)
 
 <br />
 
