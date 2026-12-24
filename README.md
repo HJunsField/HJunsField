@@ -1,30 +1,31 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0a0f14,55:0d2024,100:114541&height=172&section=header&text=HJunsField&fontSize=48&fontColor=e6fffb&fontAlignY=39&desc=Engineering%20the%20invisible&descAlignY=63&descSize=16&descColor=2dd4bf&animation=fadeIn" width="100%" />
+<!-- 상단 에디토리얼 토폴로지 배너 -->
+<img src="./assets/banner.jpg" alt="HJunsField — Engineering the invisible" width="100%" />
 
 <br />
 
-<!-- 타이핑 애니메이션 -->
+<!-- 타이핑 애니메이션 (민트 & Fira Code) -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=2DD4BF&center=true&vCenter=true&width=580&lines=Linux+System+%26+Nginx+Administration;Network+%26+Firewall+(Cisco+ASA%2C+OSPF);Building+TAC+(SSH%2FSFTP%2FSerial)+in+Rust;IT+Support+Center+(itoc)+%26+UNSEEN+Portfolio)](https://git.io/typing-svg)
 
 <br />
 
-<!-- 핵심 링크 -->
+<!-- 핵심 링크 배지 (Dual-Tone Mint) -->
 <a href="https://hjunsfield.github.io/Portfolio-Site/">
   <img src="https://img.shields.io/badge/UNSEEN%20PORTFOLIO-LIVE%20SITE-2dd4bf?style=for-the-badge&logo=googlechrome&logoColor=0f1419" alt="UNSEEN Portfolio" />
 </a>
 &nbsp;&nbsp;
 <a href="https://github.com/HJunsField?tab=repositories">
-  <img src="https://img.shields.io/badge/REPOSITORIES-VIEW%20ALL-151d24?style=for-the-badge&logo=github&logoColor=e6edf3" alt="Repositories" />
+  <img src="https://img.shields.io/badge/REPOSITORIES-VIEW%20ALL-151d24?style=for-the-badge&logo=github&logoColor=2dd4bf" alt="Repositories" />
 </a>
 
 </div>
 
 ---
 
-### About
+### 👋 About Me
 
-**이호준(HJunsField)** — 인프라 · 클라우드 · 정보보안 엔지니어링 학습 및 도구 구축 기록입니다.  
+**이호준 (HJunsField)** — 인프라 · 클라우드 · 정보보안 엔지니어링 학습 및 도구 구축 기록입니다.  
 네트워크 토폴로지, 리눅스/윈도우 서버 운영, 클라우드 인프라 및 보안 관점을 중심으로 직접 환경을 구성하고 도구를 구현·검증해 왔습니다.
 
 - **관심 분야:** Linux/Windows Server 운영 · 네트워크/방화벽 · 클라우드 인프라 · 정보보안
@@ -32,7 +33,7 @@
 
 ---
 
-### Featured Projects
+### 📌 Featured Projects
 
 <table>
   <tr>
@@ -59,7 +60,7 @@
 
 ---
 
-### Tech Stack
+### 🛠 Tech Stack
 
 <div align="center">
 
@@ -70,4 +71,19 @@
 ![Docker](https://img.shields.io/badge/Docker-151d24?style=flat-square&logo=docker&logoColor=2dd4bf)
 ![VMware](https://img.shields.io/badge/VMware-151d24?style=flat-square&logo=vmware&logoColor=5eead4)
 <br />
-![Rust](
+![Rust](https://img.shields.io/badge/Rust-151d24?style=flat-square&logo=rust&logoColor=2dd4bf)
+![Python](https://img.shields.io/badge/Python-151d24?style=flat-square&logo=python&logoColor=5eead4)
+![FastAPI](https://img.shields.io/badge/FastAPI-151d24?style=flat-square&logo=fastapi&logoColor=2dd4bf)
+![TypeScript](https://img.shields.io/badge/TypeScript-151d24?style=flat-square&logo=typescript&logoColor=5eead4)
+![React](https://img.shields.io/badge/React-151d24?style=flat-square&logo=react&logoColor=2dd4bf)
+![SQLite](https://img.shields.io/badge/SQLite-151d24?style=flat-square&logo=sqlite&logoColor=5eead4)
+
+</div>
+
+---
+
+<div align="center">
+
+<sub><a href="https://github.com/HJunsField">GitHub</a> &nbsp;·&nbsp; <a href="https://hjunsfield.github.io/Portfolio-Site/">UNSEEN Portfolio</a></sub>
+
+</div>
