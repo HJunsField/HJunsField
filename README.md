@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1116,55:0e2226,100:134e4a&height=175&section=header&text=HJunsField&fontSize=50&fontColor=f0fdfa&fontAlignY=38&desc=Engineering%20the%20invisible&descAlignY=62&descSize=17&descColor=5eead4&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d12,65:0d1b1e,100:113838&height=175&section=header&text=HJunsField&fontSize=50&fontColor=2dd4bf&fontAlignY=38&desc=Engineering%20the%20invisible&descAlignY=62&descSize=17&descColor=99f6e4&animation=fadeIn" width="100%" />
 
 <br />
 
