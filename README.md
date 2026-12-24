@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- 상단 배너 (시안 1: Slate & Mint Hairline) -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f1419,60:151d24,100:102526&height=165&section=header&text=HJunsField&fontSize=46&fontColor=f0f6fc&fontAlignY=40&desc=Engineering%20the%20invisible&descAlignY=65&descSize=16&descColor=5eead4&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111317,50:181c22,100:222730&height=165&section=header&text=HJunsField&fontSize=46&fontColor=e6edf3&fontAlignY=40&desc=Engineering%20the%20invisible&descAlignY=65&descSize=16&descColor=94a3b8&animation=fadeIn" width="100%" />
 
 <br />
 
