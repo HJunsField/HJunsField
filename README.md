@@ -1,11 +1,11 @@
 <div align="center">
 
-<!-- 상단 배너 (시안 1: Slate & Mint Hairline) -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090c10,65:12171f,100:1b222c&height=160&section=header&text=HJunsField&fontSize=44&fontColor=f1f5f9&fontAlignY=41&desc=Engineering%20the%20invisible&descAlignY=66&descSize=15&descColor=2dd4bf&animation=fadeIn" width="100%" />
+<!-- 상단 배너 (시안 2: Graphite & Ice Mist) -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111317,50:181c22,100:222730&height=165&section=header&text=HJunsField&fontSize=46&fontColor=e6edf3&fontAlignY=40&desc=Engineering%20the%20invisible&descAlignY=65&descSize=16&descColor=94a3b8&animation=fadeIn" width="100%" />
 
 <br />
 
-<!-- 기존 타이핑 애니메이션 유지 -->
+<!-- 타이핑 애니메이션 -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=2DD4BF&center=true&vCenter=true&width=580&lines=Linux+System+%26+Nginx+Administration;Network+%26+Firewall+(Cisco+ASA%2C+OSPF);Building+TAC+(SSH%2FSFTP%2FSerial)+in+Rust;IT+Support+Center+(itoc)+%26+UNSEEN+Portfolio)](https://git.io/typing-svg)
 
 <br />
@@ -71,19 +71,4 @@
 ![Docker](https://img.shields.io/badge/Docker-151d24?style=flat-square&logo=docker&logoColor=2dd4bf)
 ![VMware](https://img.shields.io/badge/VMware-151d24?style=flat-square&logo=vmware&logoColor=5eead4)
 <br />
-![Rust](https://img.shields.io/badge/Rust-151d24?style=flat-square&logo=rust&logoColor=2dd4bf)
-![Python](https://img.shields.io/badge/Python-151d24?style=flat-square&logo=python&logoColor=5eead4)
-![FastAPI](https://img.shields.io/badge/FastAPI-151d24?style=flat-square&logo=fastapi&logoColor=2dd4bf)
-![TypeScript](https://img.shields.io/badge/TypeScript-151d24?style=flat-square&logo=typescript&logoColor=5eead4)
-![React](https://img.shields.io/badge/React-151d24?style=flat-square&logo=react&logoColor=2dd4bf)
-![SQLite](https://img.shields.io/badge/SQLite-151d24?style=flat-square&logo=sqlite&logoColor=5eead4)
-
-</div>
-
----
-
-<div align="center">
-
-<sub><a href="https://github.com/HJunsField">GitHub</a> &nbsp;·&nbsp; <a href="https://hjunsfield.github.io/Portfolio-Site/">UNSEEN Portfolio</a></sub>
-
-</div>
+![Rust](
