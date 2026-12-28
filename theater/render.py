@@ -449,6 +449,42 @@ def frame(t, base, rooms, feed, cfg, data):
     return im
 
 
+CREW = (("network", "point", "Network"), ("windows", "type", "Windows"), ("security", "check", "Security"),
+        ("linux", "plan", "Linux"), ("aws", "plan", "AWS"), ("dev", "idle", "Dev"))
+
+
+def crew_bar():
+    """Six small characters in a bar that closes the stage at the bottom."""
+    w, h, floor, scale = W * SCALE, 120, 88, .66
+    im = Image.new("RGB", (w, h), BG)
+    d = ImageDraw.Draw(im)
+    d.fontmode = "1"
+    cell = (w - 12) / 6
+    for i, (role, pose, name) in enumerate(CREW):
+        a, b = round(6 + i * cell) + (2 if i else 0), round(6 + (i + 1) * cell) - (3 if i < 5 else 1)
+        d.rectangle((a, 2, b, h - 7), fill=(22, 33, 44))
+        d.rectangle((a + 2, 4, b - 2, floor), fill=(24, 40, 54))
+        d.rectangle((a + 2, floor, b - 2, h - 9), fill=(36, 50, 64))
+        d.rectangle((a + 2, floor, b - 2, floor + 1), fill=(62, 82, 100))
+        sp = people.draw(role, pose, 12)
+        size = round(sp.width * scale), round(sp.height * scale)
+        # shrink colour and outline together, then keep the edge hard
+        sp = sp.convert("RGBa").resize(size, Image.LANCZOS).convert("RGBA")
+        sp.putalpha(sp.getchannel("A").point(lambda v: 255 if v > 110 else 0))
+        box = sp.getbbox()
+        sp = sp.crop(box)
+        mid = (a + b) // 2
+        im.paste(sp, (mid - sp.width // 2, floor - sp.height + 1), sp)
+        text = Image.new("L", (round(F7.getlength(name)) + 2, 16), 0)
+        t = ImageDraw.Draw(text)
+        t.fontmode = "1"
+        t.text((0, 0), name, font=F7, fill=255)
+        text = text.crop(text.getbbox())
+        text = text.resize((text.width * 2, text.height * 2), Image.NEAREST)
+        im.paste((230, 240, 243), (mid - text.width // 2, floor + 6), text)
+    return im
+
+
 def write_gif(out, seq):
     """Store only the pixels that changed. Colour 255 means transparent."""
     colors = (seq[0].getpalette() + [0] * 768)[:768]
@@ -485,7 +521,13 @@ def main():
     rooms = [Room(r, cfg["roles"][r]) for r in ROOMS if r != "dev"]
     feed = [dict(repo=x["repo"], **x["replay"][-1]) for x in data["lanes"] if x["replay"]]
     base = backdrop(cfg, data, rooms)
-    shots = [frame(t, base, rooms, feed, cfg, data) for t in range(N)]
+    bar = crew_bar()
+    shots = []
+    for t in range(N):
+        shot = Image.new("RGB", (W * SCALE, H * SCALE + bar.height))
+        shot.paste(frame(t, base, rooms, feed, cfg, data), (0, 0))
+        shot.paste(bar, (0, H * SCALE))
+        shots.append(shot)
     w, h = shots[0].size
     atlas = Image.new("RGB", (w * 3, h * 2))                       # one palette for every frame keeps colours steady
     for i in range(6):

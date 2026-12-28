@@ -10,15 +10,14 @@ from pathlib import Path
 README = Path(__file__).parent.parent / "README.md"
 START, END = "<!-- THEATER:START -->", "<!-- THEATER:END -->"
 HIDDEN = "<!-- THEATER:HIDDEN"
-STAGE = """<a href="./theater"><img src="./assets/theater.gif" alt="Pixel-art animation of one engineer in six workshops. Network, Windows and Security show completed labs, Linux and AWS are planned, and Dev shows recent public commits." width="100%" /></a>"""
+STAGE = """<a href="./theater"><img src="./assets/theater.gif" alt="Pixel-art animation of one engineer in six workshops. Network, Windows and Security show completed labs, Linux and AWS are planned, Dev shows recent public commits, and the six characters line up below." width="100%" /></a>"""
 BANNER = re.compile(r"^<img [^>\n]*assets/banner\.jpg[^>\n]*>", re.M)
-CREW = """<a href="./theater"><img src="./assets/crew-strip.png" alt="The six roles: Network, Windows, Security, Linux, AWS and Dev" width="100%" /></a>"""
 BUTTON = re.compile(r'<a [^>]*href="([^"]+)"[^>]*>\s*<img [^>]*img\.shields\.io[^>]*>\s*</a>')
-PICTURES = (("button-home.png", "홈페이지"), ("button-repos.png", "저장소"))
+PICTURES = (("button-home.svg", "홈페이지"), ("button-repos.svg", "저장소"))
 
 
 def turn_on(text, nl):
-    """Show the link buttons, the stage and the characters. The old header stays in the file as a comment."""
+    """Show the link buttons and the stage. The old header stays in the file as a comment."""
     m = BANNER.search(text)
     end = text.find("</div>", m.end()) if m else -1
     if end < 0:                                                    # no header to replace: right above the first divider
@@ -26,10 +25,10 @@ def turn_on(text, nl):
         at = m.start() if m else 0
         return text[:at] + nl.join((START, f'<p align="center">{STAGE}</p>', END, "", "")) + text[at:]
     header = text[m.start():end].rstrip()
-    # the links come from the old buttons; the two halves touch, so nothing may stand between them
-    buttons = "".join(f'<a href="{url}"><img src="./assets/{file}" alt="{name}" width="50%" /></a>'
-                      for url, (file, name) in zip(BUTTON.findall(header), PICTURES))
-    block = nl.join((START, buttons, "", STAGE, CREW, "", HIDDEN, header.replace("-->", "--&gt;"), "-->", END))
+    # the links come from the old buttons
+    buttons = "&nbsp;&nbsp;".join(f'<a href="{url}"><img src="./assets/{file}" alt="{name}" width="212" height="40" /></a>'
+                                  for url, (file, name) in zip(BUTTON.findall(header), PICTURES))
+    block = nl.join((START, f'<p align="left">{buttons}</p>', "", STAGE, "", HIDDEN, header.replace("-->", "--&gt;"), "-->", END))
     return text[:m.start()] + block + text[m.start() + len(header):]
 
 

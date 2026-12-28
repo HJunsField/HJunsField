@@ -2,10 +2,9 @@
 
 <!-- 상단 에디토리얼 토폴로지 배너 -->
 <!-- THEATER:START -->
-<a href="https://hjunsfield.github.io/Portfolio-Site/"><img src="./assets/button-home.png" alt="홈페이지" width="50%" /></a><a href="https://github.com/HJunsField?tab=repositories"><img src="./assets/button-repos.png" alt="저장소" width="50%" /></a>
+<p align="left"><a href="https://hjunsfield.github.io/Portfolio-Site/"><img src="./assets/button-home.svg" alt="홈페이지" width="212" height="40" /></a>&nbsp;&nbsp;<a href="https://github.com/HJunsField?tab=repositories"><img src="./assets/button-repos.svg" alt="저장소" width="212" height="40" /></a></p>
 
-<a href="./theater"><img src="./assets/theater.gif" alt="Pixel-art animation of one engineer in six workshops. Network, Windows and Security show completed labs, Linux and AWS are planned, and Dev shows recent public commits." width="100%" /></a>
-<a href="./theater"><img src="./assets/crew-strip.png" alt="The six roles: Network, Windows, Security, Linux, AWS and Dev" width="100%" /></a>
+<a href="./theater"><img src="./assets/theater.gif" alt="Pixel-art animation of one engineer in six workshops. Network, Windows and Security show completed labs, Linux and AWS are planned, Dev shows recent public commits, and the six characters line up below." width="100%" /></a>
 
 <!-- THEATER:HIDDEN
 <img src="./assets/banner.jpg" alt="HJunsField — Engineering the invisible" width="100%" />

@@ -31,7 +31,7 @@ Edit `config.json`, then run **Actions → Refresh stage → Run workflow**.
 
 - When a planned role is finished, change its `status` from `planned` to `lab` and its `note` to `Completed lab`. The blueprint turns into real equipment.
 - `text` under `tasks` is the speech bubble. Each role takes up to three, and `at` is the left spot (`a`) or the right spot (`b`). Linux and AWS only have `a`.
-- The two buttons and the character strip are pictures. Change their labels or colours in `header.py`, then run `python theater/header.py`.
+- The two link buttons are `assets/button-home.svg` and `assets/button-repos.svg`. Their lettering is stored as outlines, so it stays sharp at any size.
 - `exclude` lists repositories whose commits should not appear.
 
 The stage is redrawn at 06:17 KST each day, and only when there is something new. GitHub pauses scheduled runs after 60 days without repository activity. If that happens, turn the workflow back on in the Actions tab.
