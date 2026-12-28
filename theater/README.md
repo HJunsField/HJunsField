@@ -21,7 +21,7 @@ Completed labs have real equipment, and planned roles are drawn as blue blueprin
 
 ## Go back to the previous profile
 
-Open **Actions → Switch profile → Run workflow** and pick `Previous profile`. Only the stage block leaves the README, and everything else stays as it is. Pick `Show stage` to bring it back.
+Open **Actions → Switch profile → Run workflow** and pick `Previous profile`. The stage leaves the README, the top banner comes back, and everything else stays as it is. Pick `Show stage` to bring it back.
 
 The README from before the stage is kept in [README.original.md](README.original.md).
 

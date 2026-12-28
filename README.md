@@ -1,7 +1,10 @@
 <div align="center">
 
 <!-- 상단 에디토리얼 토폴로지 배너 -->
-<img src="./assets/banner.jpg" alt="HJunsField — Engineering the invisible" width="100%" />
+<!-- THEATER:START -->
+<a href="./theater"><img src="./assets/theater.gif" alt="Pixel-art animation of one engineer in six workshops. Network, Windows and Security show completed labs, Linux and AWS are planned, and Dev shows recent public commits." width="100%" /></a>
+<!-- THEATER:BANNER <img src="./assets/banner.jpg" alt="HJunsField — Engineering the invisible" width="100%" /> -->
+<!-- THEATER:END -->
 
 <br />
 
@@ -19,14 +22,6 @@
 </a>
 
 </div>
-
-<!-- THEATER:START -->
-<p align="center">
-  <a href="./theater">
-    <img src="./assets/theater.gif" alt="Pixel-art animation of one engineer in six workshops. Network, Windows and Security show completed labs, Linux and AWS are planned, and Dev shows recent public commits." width="100%" />
-  </a>
-</p>
-<!-- THEATER:END -->
 
 ---
 
