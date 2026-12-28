@@ -1,0 +1,88 @@
+{
+  "repos": 3,
+  "commits": 25,
+  "recent30": {
+    "build": 7,
+    "fix": 3,
+    "docs": 12,
+    "ship": 3
+  },
+  "lanes": [
+    {
+      "repo": "TAC",
+      "language": "Rust",
+      "commits": 3,
+      "replay": [
+        {
+          "sha": "8bc26b2",
+          "date": "12.24",
+          "kind": "build",
+          "message": "Initial commit"
+        },
+        {
+          "sha": "fb52271",
+          "date": "12.24",
+          "kind": "ship",
+          "message": "Publish TAC Workbench development source preview (v0.99 checkpoint)"
+        },
+        {
+          "sha": "609d069",
+          "date": "12.24",
+          "kind": "docs",
+          "message": "docs: record Ubuntu development verification and renderer limits"
+        }
+      ]
+    },
+    {
+      "repo": "ITOC",
+      "language": "HTML",
+      "commits": 16,
+      "replay": [
+        {
+          "sha": "fbdb356",
+          "date": "12.22",
+          "kind": "docs",
+          "message": "docs: link development handoff from README"
+        },
+        {
+          "sha": "fcc8dff",
+          "date": "12.22",
+          "kind": "docs",
+          "message": "docs: make handoff the wiki entry point"
+        },
+        {
+          "sha": "47bfea3",
+          "date": "12.22",
+          "kind": "fix",
+          "message": "perf: optimize ITOC v1.4.30 without changing approved UI"
+        }
+      ]
+    },
+    {
+      "repo": "Portfolio-Site",
+      "language": "JavaScript",
+      "commits": 6,
+      "replay": [
+        {
+          "sha": "a550cae",
+          "date": "12.22",
+          "kind": "ship",
+          "message": "Prepare static GitHub Pages publication (no Jekyll processing)"
+        },
+        {
+          "sha": "265939e",
+          "date": "12.22",
+          "kind": "docs",
+          "message": "docs: add direct link to published portfolio"
+        },
+        {
+          "sha": "988d882",
+          "date": "12.22",
+          "kind": "fix",
+          "message": "Optimize UNSEEN v21 asset loading and motion rendering"
+        }
+      ]
+    }
+  ],
+  "updated": "2026.12.28 11:56 KST"
+}

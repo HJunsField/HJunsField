@@ -1,0 +1,41 @@
+name: Refresh stage
+
+on:
+  schedule:
+    - cron: "17 21 * * *"   # 06:17 KST every day
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: profile
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Read commits and redraw the stage
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          MANUAL: ${{ github.event_name == 'workflow_dispatch' }}
+        run: |
+          if ! grep -q "THEATER:START" README.md; then
+            echo "The stage is off, skipping."
+            exit 0
+          fi
+          if [ "$MANUAL" = "true" ]; then python theater/fetch.py --force; else python theater/fetch.py; fi
+          if git diff --quiet -- theater/data.json; then
+            echo "No new commits."
+            exit 0
+          fi
+          pip install --quiet pillow==13.0.0
+          python theater/render.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add theater/data.json assets/theater.gif
+          git commit -m "chore: refresh theater"
+          git push

@@ -1,0 +1,106 @@
+{
+  "owner": "HJunsField",
+  "title": "HJunsField",
+  "tagline": "ENGINEERING THE INVISIBLE",
+  "focus": "Security · Network · Infrastructure · Cloud",
+  "timezone_hours": 9,
+  "timezone_label": "KST",
+  "repos": [],
+  "exclude": [
+    "HJunsField"
+  ],
+  "labels": {
+    "Portfolio-Site": "UNSEEN"
+  },
+  "roles": {
+    "network": {
+      "name": "Network",
+      "status": "lab",
+      "note": "Completed lab",
+      "tasks": [
+        {
+          "at": "b",
+          "text": "Cisco Packet Tracer network lab"
+        },
+        {
+          "at": "a",
+          "text": "Certified: ICQA Network Administrator Level 2"
+        },
+        {
+          "at": "b",
+          "text": "Next up: CCNA",
+          "done": false
+        }
+      ]
+    },
+    "windows": {
+      "name": "Windows",
+      "status": "lab",
+      "note": "Completed lab",
+      "tasks": [
+        {
+          "at": "b",
+          "text": "Redundant DC, DNS and DHCP"
+        },
+        {
+          "at": "a",
+          "text": "OUs, GPOs and LAPS"
+        },
+        {
+          "at": "a",
+          "text": "Found a SYSVOL sync issue, checked replication"
+        }
+      ]
+    },
+    "security": {
+      "name": "Security",
+      "status": "lab",
+      "note": "Done in Windows lab",
+      "tasks": [
+        {
+          "at": "b",
+          "text": "Password and admin logon policies"
+        },
+        {
+          "at": "b",
+          "text": "SMB1 disabled"
+        },
+        {
+          "at": "a",
+          "text": "PingCastle and KISA script checks"
+        }
+      ]
+    },
+    "linux": {
+      "name": "Linux",
+      "status": "planned",
+      "note": "Planned",
+      "tasks": [
+        {
+          "at": "a",
+          "text": "Planned: a web server for static sites"
+        },
+        {
+          "at": "a",
+          "text": "Certified: Linux Master Level 2",
+          "done": true
+        }
+      ]
+    },
+    "aws": {
+      "name": "AWS",
+      "status": "planned",
+      "note": "Planned",
+      "tasks": [
+        {
+          "at": "a",
+          "text": "Planned: AWS infrastructure"
+        },
+        {
+          "at": "a",
+          "text": "Planned: AWS certification"
+        }
+      ]
+    }
+  }
+}

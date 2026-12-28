@@ -20,6 +20,14 @@
 
 </div>
 
+<!-- THEATER:START -->
+<p align="center">
+  <a href="./theater">
+    <img src="./assets/theater.gif" alt="Pixel-art animation of one engineer in six workshops. Network, Windows and Security show completed labs, Linux and AWS are planned, and Dev shows recent public commits." width="100%" />
+  </a>
+</p>
+<!-- THEATER:END -->
+
 ---
 
 ### 👋 About Me
