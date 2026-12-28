@@ -1,13 +1,38 @@
 {
   "repos": 3,
-  "commits": 25,
+  "commits": 27,
   "recent30": {
-    "build": 7,
+    "build": 8,
     "fix": 3,
-    "docs": 12,
+    "docs": 13,
     "ship": 3
   },
   "lanes": [
+    {
+      "repo": "Portfolio-Site",
+      "language": "JavaScript",
+      "commits": 8,
+      "replay": [
+        {
+          "sha": "988d882",
+          "date": "12.22",
+          "kind": "fix",
+          "message": "Optimize UNSEEN v21 asset loading and motion rendering"
+        },
+        {
+          "sha": "cefedc7",
+          "date": "12.28",
+          "kind": "build",
+          "message": "Add resume, deck viewer, topology and command palette (v21-public.3)"
+        },
+        {
+          "sha": "eb250d4",
+          "date": "12.28",
+          "kind": "docs",
+          "message": "Document v21-public.3: handoff, decisions, verification, architecture"
+        }
+      ]
+    },
     {
       "repo": "TAC",
       "language": "Rust",
@@ -57,32 +82,7 @@
           "message": "perf: optimize ITOC v1.4.30 without changing approved UI"
         }
       ]
-    },
-    {
-      "repo": "Portfolio-Site",
-      "language": "JavaScript",
-      "commits": 6,
-      "replay": [
-        {
-          "sha": "a550cae",
-          "date": "12.22",
-          "kind": "ship",
-          "message": "Prepare static GitHub Pages publication (no Jekyll processing)"
-        },
-        {
-          "sha": "265939e",
-          "date": "12.22",
-          "kind": "docs",
-          "message": "docs: add direct link to published portfolio"
-        },
-        {
-          "sha": "988d882",
-          "date": "12.22",
-          "kind": "fix",
-          "message": "Optimize UNSEEN v21 asset loading and motion rendering"
-        }
-      ]
     }
   ],
-  "updated": "2026.12.28 11:56 KST"
+  "updated": "2026.12.29 06:47 KST"
 }
