@@ -3,8 +3,11 @@
 <!-- 상단 에디토리얼 토폴로지 배너 -->
 <!-- THEATER:START -->
 <a href="./theater"><img src="./assets/theater.gif" alt="Pixel-art animation of one engineer in six workshops. Network, Windows and Security show completed labs, Linux and AWS are planned, and Dev shows recent public commits." width="100%" /></a>
-<!-- THEATER:BANNER <img src="./assets/banner.jpg" alt="HJunsField — Engineering the invisible" width="100%" /> -->
-<!-- THEATER:END -->
+
+<a href="https://hjunsfield.github.io/Portfolio-Site/"><img src="https://img.shields.io/badge/UNSEEN%20PORTFOLIO-LIVE%20SITE-2dd4bf?style=for-the-badge&logo=googlechrome&logoColor=0f1419" alt="UNSEEN Portfolio" /></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/HJunsField?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-VIEW%20ALL-151d24?style=for-the-badge&logo=github&logoColor=2dd4bf" alt="Repositories" /></a>
+
+<!-- THEATER:HIDDEN
+<img src="./assets/banner.jpg" alt="HJunsField — Engineering the invisible" width="100%" />
 
 <br />
 
@@ -12,7 +15,7 @@
 
 <br />
 
-<!-- 핵심 링크 배지 (Dual-Tone Mint) -->
+<!-- 핵심 링크 배지 (Dual-Tone Mint) --&gt;
 <a href="https://hjunsfield.github.io/Portfolio-Site/">
   <img src="https://img.shields.io/badge/UNSEEN%20PORTFOLIO-LIVE%20SITE-2dd4bf?style=for-the-badge&logo=googlechrome&logoColor=0f1419" alt="UNSEEN Portfolio" />
 </a>
@@ -20,6 +23,8 @@
 <a href="https://github.com/HJunsField?tab=repositories">
   <img src="https://img.shields.io/badge/REPOSITORIES-VIEW%20ALL-151d24?style=for-the-badge&logo=github&logoColor=2dd4bf" alt="Repositories" />
 </a>
+-->
+<!-- THEATER:END -->
 
 </div>
 
