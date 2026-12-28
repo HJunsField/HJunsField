@@ -28,7 +28,7 @@ def turn_on(text, nl):
     # the links come from the old buttons
     buttons = "&nbsp;&nbsp;".join(f'<a href="{url}"><img src="./assets/{file}" alt="{name}" width="212" height="40" /></a>'
                                   for url, (file, name) in zip(BUTTON.findall(header), PICTURES))
-    block = nl.join((START, f'<p align="left">{buttons}</p>', "", STAGE, "", HIDDEN, header.replace("-->", "--&gt;"), "-->", END))
+    block = nl.join((START, f'<p align="center">{buttons}</p>', "", STAGE, "", HIDDEN, header.replace("-->", "--&gt;"), "-->", END))
     return text[:m.start()] + block + text[m.start() + len(header):]
 
 
