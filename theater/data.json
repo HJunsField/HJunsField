@@ -1,13 +1,38 @@
 {
-  "repos": 3,
-  "commits": 27,
+  "repos": 4,
+  "commits": 61,
   "recent30": {
-    "build": 8,
-    "fix": 3,
-    "docs": 13,
+    "build": 36,
+    "fix": 4,
+    "docs": 18,
     "ship": 3
   },
   "lanes": [
+    {
+      "repo": "dot-crew",
+      "language": "Tcl",
+      "commits": 34,
+      "replay": [
+        {
+          "sha": "02a85ad",
+          "date": "12.29",
+          "kind": "build",
+          "message": "[X]는 알림 영역으로 숨기기(우클릭 종료), 조합 중인 한글을 확정한 뒤 보내기"
+        },
+        {
+          "sha": "6671a9a",
+          "date": "12.29",
+          "kind": "docs",
+          "message": "Windows 입력 칸을 기본 입력 칸으로 바꿔 한글 꼬임 고치기, 도움말은 고른 운영체제만 보이고 중복 정리"
+        },
+        {
+          "sha": "a023c31",
+          "date": "12.29",
+          "kind": "docs",
+          "message": "탭을 브라우저 탭처럼 끌어 옮기고 떼고 합치기, README와 작업 창 그림 갱신"
+        }
+      ]
+    },
     {
       "repo": "Portfolio-Site",
       "language": "JavaScript",
@@ -57,32 +82,7 @@
           "message": "docs: record Ubuntu development verification and renderer limits"
         }
       ]
-    },
-    {
-      "repo": "ITOC",
-      "language": "HTML",
-      "commits": 16,
-      "replay": [
-        {
-          "sha": "fbdb356",
-          "date": "12.22",
-          "kind": "docs",
-          "message": "docs: link development handoff from README"
-        },
-        {
-          "sha": "fcc8dff",
-          "date": "12.22",
-          "kind": "docs",
-          "message": "docs: make handoff the wiki entry point"
-        },
-        {
-          "sha": "47bfea3",
-          "date": "12.22",
-          "kind": "fix",
-          "message": "perf: optimize ITOC v1.4.30 without changing approved UI"
-        }
-      ]
     }
   ],
-  "updated": "2026.12.29 06:47 KST"
+  "updated": "2026.12.30 06:49 KST"
 }
