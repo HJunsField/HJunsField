@@ -1,35 +1,35 @@
 {
   "repos": 4,
-  "commits": 61,
+  "commits": 67,
   "recent30": {
-    "build": 36,
+    "build": 40,
     "fix": 4,
-    "docs": 18,
-    "ship": 3
+    "docs": 19,
+    "ship": 4
   },
   "lanes": [
     {
       "repo": "dot-crew",
       "language": "Tcl",
-      "commits": 34,
+      "commits": 40,
       "replay": [
         {
-          "sha": "02a85ad",
-          "date": "12.29",
+          "sha": "fe430de",
+          "date": "12.30",
           "kind": "build",
-          "message": "[X]는 알림 영역으로 숨기기(우클릭 종료), 조합 중인 한글을 확정한 뒤 보내기"
+          "message": "Codex: 다른 곳이 붙잡은 대화는 복사해 이어 가고, [터미널]은 상주 서버 없이 열기"
         },
         {
-          "sha": "6671a9a",
-          "date": "12.29",
-          "kind": "docs",
-          "message": "Windows 입력 칸을 기본 입력 칸으로 바꿔 한글 꼬임 고치기, 도움말은 고른 운영체제만 보이고 중복 정리"
+          "sha": "d3d961e",
+          "date": "12.30",
+          "kind": "build",
+          "message": "터미널이 열려 있으면 Claude도 대화를 복사해 이어 가기 (보낸 말이 빠지지 않게)"
         },
         {
-          "sha": "a023c31",
-          "date": "12.29",
+          "sha": "0d5c84e",
+          "date": "12.30",
           "kind": "docs",
-          "message": "탭을 브라우저 탭처럼 끌어 옮기고 떼고 합치기, README와 작업 창 그림 갱신"
+          "message": "README: 작업 창 캡처 갱신, 터미널 함께 쓰기의 확인 범위"
         }
       ]
     },
@@ -84,5 +84,5 @@
       ]
     }
   ],
-  "updated": "2026.12.30 06:49 KST"
+  "updated": "2026.12.31 06:49 KST"
 }
