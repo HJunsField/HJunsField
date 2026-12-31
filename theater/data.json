@@ -1,13 +1,38 @@
 {
   "repos": 4,
-  "commits": 67,
+  "commits": 68,
   "recent30": {
-    "build": 40,
+    "build": 41,
     "fix": 4,
     "docs": 19,
     "ship": 4
   },
   "lanes": [
+    {
+      "repo": "TAC",
+      "language": "Rust",
+      "commits": 4,
+      "replay": [
+        {
+          "sha": "fb52271",
+          "date": "12.24",
+          "kind": "ship",
+          "message": "Publish TAC Workbench development source preview (v0.99 checkpoint)"
+        },
+        {
+          "sha": "609d069",
+          "date": "12.24",
+          "kind": "docs",
+          "message": "docs: record Ubuntu development verification and renderer limits"
+        },
+        {
+          "sha": "99ebc97",
+          "date": "12.31",
+          "kind": "build",
+          "message": "feat: preserve verified Windows development source checkpoint"
+        }
+      ]
+    },
     {
       "repo": "dot-crew",
       "language": "Tcl",
@@ -57,32 +82,7 @@
           "message": "Document v21-public.3: handoff, decisions, verification, architecture"
         }
       ]
-    },
-    {
-      "repo": "TAC",
-      "language": "Rust",
-      "commits": 3,
-      "replay": [
-        {
-          "sha": "8bc26b2",
-          "date": "12.24",
-          "kind": "build",
-          "message": "Initial commit"
-        },
-        {
-          "sha": "fb52271",
-          "date": "12.24",
-          "kind": "ship",
-          "message": "Publish TAC Workbench development source preview (v0.99 checkpoint)"
-        },
-        {
-          "sha": "609d069",
-          "date": "12.24",
-          "kind": "docs",
-          "message": "docs: record Ubuntu development verification and renderer limits"
-        }
-      ]
     }
   ],
-  "updated": "2026.12.31 06:49 KST"
+  "updated": "2027.01.01 06:45 KST"
 }
